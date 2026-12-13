@@ -1,30 +1,53 @@
-# Publica o TREINAMENTO DATACON: página do link com senha, player e as telas de exemplo de cada portal.
+# Publica o TREINAMENTO DATACON: página do link com senha, player, as telas de exemplo de cada portal
+# e os áudios gravados com voz humana (a mesma voz neural feminina do treinamento da NexumCell, pelo edge-tts, sem custo).
 # Tudo é montado do repositório nexumrh/datacon (web/vitrine) e do nexumrh/datacon-caixa, a cada hora e a cada envio.
+# Os áudios ficam guardados neste repositório (pasta audio): só grava de novo a tela cujo texto mudou.
 name: Site do treinamento
 on:
   push: { branches: [main] }
   workflow_dispatch:
   schedule: [{ cron: '41 * * * *' }]
-permissions: { contents: read, pages: write, id-token: write }
-concurrency: { group: pages, cancel-in-progress: true }
+permissions: { contents: write, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
     steps:
+      - uses: actions/checkout@v4
+        with: { path: proprio }
       - uses: actions/checkout@v4
         with: { repository: nexumrh/datacon, path: datacon }
       - uses: actions/checkout@v4
         with: { repository: nexumrh/datacon-caixa, path: caixa }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Instalar
+        working-directory: datacon/web
+        run: npm ci && pip install edge-tts
+      - name: Gravar os áudios (voz humana)
+        run: |
+          mkdir -p proprio/audio
+          node datacon/web/vitrine/roteiro-audio.mjs "$GITHUB_WORKSPACE/proprio/audio/roteiro.json"
+          python datacon/web/vitrine/gerar-audio.py proprio/audio
+      - name: Guardar os áudios novos
+        working-directory: proprio
+        run: |
+          git config user.name "datacon-bot"
+          git config user.email "datacon-bot@users.noreply.github.com"
+          git add audio
+          if ! git diff --cached --quiet; then git commit -q -m "Áudios do treinamento" && (git push || (git pull --rebase && git push)); fi
       - name: Montar o site
         working-directory: datacon/web
         env:
           SERVIDOR_URL: "${{ vars.SERVIDOR_URL || 'https://datacon.nexumrh1.workers.dev' }}"
         run: |
-          npm ci
           bash vitrine/montar-site.sh "$GITHUB_WORKSPACE/site" "$GITHUB_WORKSPACE/caixa" /TREINAMENTO-DATACON/
+          mkdir -p "$GITHUB_WORKSPACE/site/audio"
+          cp "$GITHUB_WORKSPACE"/proprio/audio/*.mp3 "$GITHUB_WORKSPACE/proprio/audio/versao.json" "$GITHUB_WORKSPACE/site/audio/" 2>/dev/null || true
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
       - id: deploy
