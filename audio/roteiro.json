@@ -1,0 +1,626 @@
+[
+ {
+  "id": "vendedor-inicio",
+  "texto": "Tela inicial. Olá! Seja bem-vindo ao treinamento do portal do vendedor do DATACON. Esta é a tela inicial, a primeira coisa que você vê ao entrar. No topo aparecem o seu nome, a sua matrícula, o seu perfil e a empresa. Vamos passar por cada parte do sistema com calma, e no fim tem uma prova rápida. A venda só é liberada para você depois que você concluir este treinamento."
+ },
+ {
+  "id": "vendedor-atalhos",
+  "texto": "Atalhos do dia a dia. Estes são os atalhos. Vender abre a venda guiada. Ler QR Code usa a câmera para ler a etiqueta ou o código do aparelho. Estoque, Protocolos, Notificações e Chamados levam direto para essas telas. Logo abaixo você vê as suas lojas e as campanhas que estão valendo na sua loja agora."
+ },
+ {
+  "id": "vendedor-menu",
+  "texto": "Menu lateral. Este é o menu lateral. Ele mostra só o que o seu perfil pode usar. Os itens ficam em grupos: vendas, estoque, empresa e conta. No celular, o menu abre pelo botão Menu no canto de cima. Em Trocar de empresa você troca de empresa, se trabalhar em mais de uma, e em Sair você encerra o acesso."
+ },
+ {
+  "id": "vendedor-venda-tipo",
+  "texto": "Venda: tipo de venda. Esta é a tela de vendas. A venda é guiada em etapas. Primeiro você escolhe o tipo: venda de aparelho, venda de acessório, aparelho com acessórios juntos, ou orçamento. O orçamento não baixa o estoque e não vai para o caixa: ele fica salvo para virar venda depois."
+ },
+ {
+  "id": "vendedor-venda-etapas",
+  "texto": "Venda: as etapas. Nesta barra você acompanha as etapas da venda: tipo de venda, itens, dados do cliente, conferência do pedido, recebimento e envio ao caixa. A etapa atual fica destacada. Você pode voltar a uma etapa que já fez tocando nela, ou no botão Anterior."
+ },
+ {
+  "id": "vendedor-venda-itens",
+  "texto": "Venda: itens do pedido. Nos itens do pedido você informa o produto. No campo Referência ou IMEI, bipe o código de barras, digite o IMEI do aparelho ou o código APA ou ACE, e aperte Enter. O sistema preenche a descrição e o valor. A quantidade de aparelho é sempre um, porque cada aparelho tem o seu IMEI. No campo Desconto você coloca o desconto em reais daquele item."
+ },
+ {
+  "id": "vendedor-venda-pesquisa",
+  "texto": "Janela: pesquisa de produtos. Se você não tiver o código em mãos, toque na lupa ao lado do campo. Abre esta janela de pesquisa de produtos. Digite o modelo, a marca ou o nome, toque em Pesquisar, e depois em Escolher no produto certo. A lista mostra quanto tem em estoque na sua loja. Produto sem saldo não pode ser vendido."
+ },
+ {
+  "id": "vendedor-venda-carrinho",
+  "texto": "Venda: carrinho. Depois de escolher o produto, toque em Adicionar item. Ele entra nesta tabela, que é o carrinho, com referência, descrição, quantidade, valor, desconto e total. Para tirar um item, toque em Remover na linha dele. Quando estiver tudo certo, toque em Próximo."
+ },
+ {
+  "id": "vendedor-venda-cliente",
+  "texto": "Venda: dados do cliente. Agora os dados do cliente. Digite o CPF e toque em Buscar por CPF. Se o cliente já existe, os dados aparecem. Se não existe, abre o cadastro na hora, com os campos obrigatórios marcados com asterisco: nome, nascimento, endereço, e-mail, telefone e celular. Os dados pessoais ficam guardados com criptografia, seguindo a LGPD. Só marque a autorização de ofertas por WhatsApp e e-mail se o cliente concordar. Embaixo aparecem as campanhas que valem para esta venda."
+ },
+ {
+  "id": "vendedor-venda-conferencia",
+  "texto": "Venda: conferência do pedido. Na conferência do pedido você revisa tudo antes de cobrar: tipo de venda, cliente, loja, vendedor e cada item com valor e desconto. Aqui também dá para colocar um desconto no pedido inteiro e uma observação. Atenção: se o desconto passar do seu limite, aparece um aviso, e a venda vai primeiro para o gerente autorizar antes de chegar ao caixa."
+ },
+ {
+  "id": "vendedor-venda-recebimento",
+  "texto": "Venda: recebimento. No recebimento você informa como o cliente vai pagar: cartão de crédito com as parcelas, cartão de débito, dinheiro, PIX ou financeira, com o nome dela. Dá para dividir o valor em mais de uma forma, por exemplo parte no PIX e parte no cartão. A soma precisa fechar com o total. Quem confirma o pagamento de verdade é o caixa, na hora da cobrança."
+ },
+ {
+  "id": "vendedor-venda-envio",
+  "texto": "Venda: envio ao caixa. Por último, o envio ao caixa. Ao tocar em Enviar para o caixa, os produtos ficam reservados e a venda aparece na fila do DATACON CAIXA da loja, com um número de protocolo. Oriente o cliente a ir ao caixa e informar esse protocolo. O estoque só é baixado quando o caixa confirma o pagamento. Depois você pode tocar em Ver a ordem ou começar uma Nova venda."
+ },
+ {
+  "id": "vendedor-minhas-vendas",
+  "texto": "Minhas vendas. Em Minhas vendas ficam as suas vendas e orçamentos. Use os filtros de loja e de situação. As situações são: orçamento, desconto aguardando autorização, aguardando pagamento, reserva vencida, paga, venda perdida, cancelada e devolvida. Reserva vencida quer dizer que o cliente não pagou no tempo da reserva e os produtos voltaram para o estoque."
+ },
+ {
+  "id": "vendedor-ordem",
+  "texto": "Janela: detalhe da ordem. Tocando em uma venda, abre a janela da ordem. Ela mostra o histórico, os itens, o cliente, os pagamentos e quem fez cada coisa. Daqui você baixa o comprovante em PDF e manda pelo WhatsApp. Se precisar cancelar, toque em Cancelar pelo SOLUTION: o pedido vira um chamado para o suporte técnico, que confere, cancela e avisa você. Um orçamento pode ser convertido em venda por aqui, e uma venda paga pode virar troca."
+ },
+ {
+  "id": "vendedor-protocolos",
+  "texto": "Ordens e protocolos. Ordens e protocolos mostra as ordens da loja com o vendedor de cada uma. É aqui que você consulta uma venda pelo número do protocolo quando o cliente volta na loja. Cada linha mostra a data, o cliente, a quantidade de itens, o total e a situação."
+ },
+ {
+  "id": "vendedor-relacionamento",
+  "texto": "Relacionamento com o cliente. Relacionamento é o pós-venda. Na agenda de contatos aparecem os clientes que você precisa procurar: retorno depois da compra, aniversário, quem parou de comprar. Em Agendar contato você marca um retorno com data e motivo. Em Reclamações ficam as reclamações com prazo. Esses dados ficam só na sua empresa."
+ },
+ {
+  "id": "vendedor-aparelhos",
+  "texto": "Estoque de aparelhos. No estoque de aparelhos você consulta cada aparelho com o código APA, o IMEI e a situação: disponível, reservado, vendido, em trânsito. Ver por aparelho ou por modelo muda a forma de agrupar. O botão Ler código abre a câmera ou o leitor para achar o aparelho na hora. Imprimir e Salvar PDF geram o relatório."
+ },
+ {
+  "id": "vendedor-ler-codigo",
+  "texto": "Janela: ler código. Esta é a janela de leitura de código. Ela funciona com a câmera do celular ou com o leitor físico. Aponte para a etiqueta, o IMEI, o serial ou o código de barras, e o sistema mostra o produto encontrado."
+ },
+ {
+  "id": "vendedor-acessorios",
+  "texto": "Acessórios. Em Acessórios ficam capas, películas, fones e outros, com o código ACE gerado sozinho. As abas separam por tipo e mostram a quantidade. A coluna Saldo na loja mostra quanto tem na sua loja. Marque Só estoque baixo ou esgotado para ver o que está acabando."
+ },
+ {
+  "id": "vendedor-garantias",
+  "texto": "Garantias e assistência. Em Garantias você consulta a garantia pelo IMEI, pelo código do aparelho ou pelo protocolo da venda. O Guia de garantia explica as regras para o cliente. A assistência registra o defeito, gera o termo e controla o prazo legal de 30 dias."
+ },
+ {
+  "id": "vendedor-campanhas",
+  "texto": "Campanhas. Em Campanhas você acompanha os desafios de vendas da empresa: o período, as regras, o prêmio e a sua posição. A classificação é apurada ao vivo, e só contam vendas válidas e pagas dentro do período. Fique de olho nas que terminam em até três dias."
+ },
+ {
+  "id": "vendedor-metas-app",
+  "texto": "Minhas Metas no celular. Além do DATACON existe o aplicativo Minhas Metas, onde você acompanha a sua meta do mês. Quem libera o seu acesso é o administrador da empresa, e você recebe por e-mail um link para criar a senha. Depois é só entrar com a sua matrícula ou o seu CPF. No aplicativo aparecem o quanto você já vendeu, a meta, a barra de progresso, quanto falta e o bônus de cada faixa. Contam só as vendas do DATACON, e a venda entra quando o caixa dá a baixa de recebido. Devolução e cancelamento descontam. Quando sair uma campanha nova, ela aparece com imagem e um aviso, e você toca em Entendido. Na campanha a cada quantidade, por exemplo a cada três celulares vendidos, o aplicativo mostra quanto você já ganhou e quanto falta para o próximo prêmio."
+ },
+ {
+  "id": "vendedor-solution",
+  "texto": "SOLUTION, o suporte. O SOLUTION é o suporte do DATACON. Em Conversar agora o assistente responde na hora pela base de ajuda. Se não resolver, toque em Falar com um atendente. Dá para mandar prints e arquivos pelo clipe. Abrir chamado detalhado serve para problemas que precisam de mais explicação. As perguntas frequentes ficam logo abaixo."
+ },
+ {
+  "id": "vendedor-atividades",
+  "texto": "Minhas atividades. Em Minhas atividades fica o registro de tudo o que você fez no sistema: quem fez, quando, o quê e o motivo. Esses registros não podem ser alterados nem apagados. Por isso, sempre preencha o motivo com cuidado quando o sistema pedir."
+ },
+ {
+  "id": "vendedor-conta",
+  "texto": "Minha conta e segurança. Em Minha conta você vê a sua matrícula. Para entrar, você pode digitar só os números da matrícula no lugar do CPF ou do e-mail, com a sua senha. Aqui também fica a verificação em duas etapas, com o aplicativo autenticador, e a troca de senha, que tem seis números. Nunca passe a sua senha nem o código do autenticador para ninguém, nem para o suporte."
+ },
+ {
+  "id": "vendedor-fim",
+  "texto": "Prova e liberação da venda. Muito bem, você viu todas as telas do portal do vendedor. Agora vem uma prova curta. Para ser aprovado você precisa acertar pelo menos setenta por cento. Se errar, pode rever as telas e tentar de novo. Quando concluir todos os módulos do seu curso, a venda é liberada na hora para você."
+ },
+ {
+  "id": "caixa-caixa-inicio",
+  "texto": "O DATACON CAIXA. Agora o DATACON CAIXA, a frente de caixa da loja. Ele é um portal separado, que você abre no computador do caixa. No menu da esquerda ficam a frente de caixa, o caixa do turno, a gestão e as preferências. Alguns itens têm tecla de atalho: F9 para receber vendas, F3 para consulta de preço e F10 para sangria e suprimento."
+ },
+ {
+  "id": "caixa-caixa-abrir",
+  "texto": "Abrir o caixa. Todo turno começa com a abertura do caixa. Você escolhe a loja, conta o troco inicial que está na gaveta, nota por nota e moeda por moeda, e confirma. O caixa fica aberto no seu nome até o fechamento. Sem caixa aberto não dá para receber venda. Este é o resumo do turno, que mostra o troco inicial, o que foi recebido, as sangrias e os suprimentos."
+ },
+ {
+  "id": "caixa-caixa-resumo",
+  "texto": "Resumo do turno. O Resumo do turno mostra, ao vivo, o operador, a loja, a hora em que o caixa abriu, o troco inicial, o total recebido, o ticket médio e os valores por forma de pagamento, por hora e por vendedor. Leitura X imprime o resumo parcial na impressora de cupom, e Relatório parcial gera o PDF, sem fechar o caixa."
+ },
+ {
+  "id": "caixa-caixa-fila",
+  "texto": "Receber vendas: a fila. Em Receber vendas fica a fila das vendas que os vendedores enviaram para este caixa, da mais antiga para a mais nova. Cada venda mostra o protocolo, o cliente, o vendedor e o total. Peça ao cliente o número do protocolo e procure na fila. Venda com desconto aguardando autorização aparece marcada e só pode ser recebida depois que o gerente autorizar."
+ },
+ {
+  "id": "caixa-caixa-receber",
+  "texto": "Janela: receber a venda. Ao abrir a venda, você confere os itens e as formas de pagamento que o vendedor previu. Em dinheiro, informe o valor entregue pelo cliente e o sistema mostra o troco. No crédito, escolha as parcelas. Se a maquininha for integrada, o valor vai direto para ela. Se não for, passe o cartão na maquininha comum e só confirme depois de aprovado. Toque em Confirmar recebimento: o estoque é baixado e o comprovante sai para imprimir."
+ },
+ {
+  "id": "caixa-caixa-consulta",
+  "texto": "Consulta de preço. A consulta de preço, tecla F3, serve para responder o cliente rápido. Bipe ou digite o código, o IMEI ou o nome do produto, e aparece o preço, o saldo e os detalhes do item."
+ },
+ {
+  "id": "caixa-caixa-calculadora",
+  "texto": "Calculadora. A calculadora mostra quanto fica cada parcela no cartão de crédito e o valor total com as taxas da empresa, para você orientar o cliente antes de passar o cartão."
+ },
+ {
+  "id": "caixa-caixa-movimentos",
+  "texto": "Sangria e suprimento. Sangria é a retirada de dinheiro da gaveta, por exemplo para depositar no cofre. Suprimento é o reforço de troco. Toda sangria e todo suprimento pedem o valor e o motivo, e ficam registrados com o seu nome e a hora. Use a tecla F10 para abrir esta tela."
+ },
+ {
+  "id": "caixa-caixa-vendas",
+  "texto": "Vendas do caixa e estorno. Em Vendas do caixa ficam todas as vendas recebidas neste caixa, com as formas de pagamento e o troco. Daqui você reimprime o comprovante. O estorno também começa aqui: escolha a venda, a forma de devolução, como dinheiro, PIX ou estorno no cartão, e informe o motivo e o comprovante. O estorno pede autorização conforme as regras da empresa."
+ },
+ {
+  "id": "caixa-caixa-notas",
+  "texto": "Notas fiscais. Em Notas fiscais ficam as NFC-e emitidas no caixa. Quando a emissão está ligada, a nota sai sozinha ao confirmar o recebimento. Daqui você consulta, reimprime e acompanha as notas recusadas. Atenção: o ambiente fiscal é de produção, então toda nota emitida vale de verdade. Nunca emita nota para teste."
+ },
+ {
+  "id": "caixa-caixa-fechar",
+  "texto": "Fechar o caixa. No fim do turno você fecha o caixa. Conte o dinheiro da gaveta e informe o valor contado de cada forma de pagamento. O sistema calcula o esperado: troco inicial, mais vendas em dinheiro, mais suprimentos, menos sangrias e estornos em dinheiro. A diferença é a quebra de caixa. Se houver quebra, é obrigatório escrever uma observação, e o administrador é avisado. Na conferência cega o esperado fica escondido até você informar o contado."
+ },
+ {
+  "id": "caixa-caixa-relatorio",
+  "texto": "Relatório de caixas. O relatório de caixas, para quem tem permissão, mostra os fechamentos por operador, por loja e por período, com o esperado, o contado e as diferenças. Dá para imprimir ou salvar em PDF."
+ },
+ {
+  "id": "caixa-caixa-gestao",
+  "texto": "Lojas, equipe e liberações. Para o gerente e o administrador, o menu do caixa mostra ainda o grupo Administração. Em Lojas ficam as lojas e os dados da nota. Em Equipe e acessos você libera quem pode usar o caixa, e em Liberações do caixa ficam as permissões especiais, como desconto e estorno. O operador de caixa comum não vê esse grupo."
+ },
+ {
+  "id": "caixa-caixa-config",
+  "texto": "Preferências. Em Preferências você ajusta o caixa neste computador, como a impressora do comprovante e o jeito de imprimir. Se a tela do caixa travar ou der erro, use o chat do SOLUTION no canto da tela e mande o print."
+ },
+ {
+  "id": "caixa-caixa-fim",
+  "texto": "Fim do módulo do caixa. Pronto, você conheceu o DATACON CAIXA. Lembre: abrir o caixa contando o troco, receber pela fila com o protocolo, registrar toda sangria e suprimento com motivo, e fechar contando o dinheiro no fim do turno. Agora vamos para a prova deste módulo."
+ },
+ {
+  "id": "gerente-g-inicio",
+  "texto": "Tela inicial do gerente. Olá! Este é o treinamento do portal do gerente. Na tela inicial você tem os atalhos, as suas lojas e os cadastros aguardando aprovação. Também aparece o DATACON Gestor: aponte a câmera do celular para o QR Code e adicione à tela inicial. Pelo Gestor você vê as vendas do dia, abre e fecha o caixa da loja e fala com o SOLUTION, sem abrir o sistema todo."
+ },
+ {
+  "id": "gerente-g-menu",
+  "texto": "Menu do gerente. O menu do gerente é maior que o do vendedor. Além das vendas, você tem clientes, recebimentos, todo o estoque, lojas, gerentes e vendedores, documentos, ranking, DATACON Intelligence e indicadores. O que você vê é sempre limitado às lojas que estão no seu cadastro."
+ },
+ {
+  "id": "gerente-g-desconto",
+  "texto": "Autorizar desconto. Quando um vendedor dá desconto acima do limite dele, a venda fica como desconto aguardando autorização. Abra a ordem em Ordens e protocolos. Confira os itens, o desconto e o motivo, e toque em Autorizar desconto ou em Recusar desconto. Depois de autorizada, a venda vai sozinha para a fila do caixa. A sua decisão fica registrada na auditoria."
+ },
+ {
+  "id": "gerente-g-protocolos",
+  "texto": "Ordens e protocolos da loja. Aqui você acompanha todas as ordens das suas lojas, com o vendedor de cada uma. Use os filtros por loja e por situação para achar o que está parado, como reservas vencidas e descontos pendentes. Dentro da ordem você vê o histórico completo, quem fez cada etapa e os pagamentos."
+ },
+ {
+  "id": "gerente-g-clientes",
+  "texto": "Clientes. Em Clientes você busca pelo nome ou pelo CPF antes de cadastrar, para não duplicar. O cadastro pede CPF válido e telefone com DDD. No cliente aparecem o histórico de compras, os aparelhos que ele comprou e as garantias. Os dados pessoais só aparecem para quem pode ver."
+ },
+ {
+  "id": "gerente-g-cliente-novo",
+  "texto": "Janela: novo cliente. Esta é a janela de cadastro do cliente, com os dados pessoais, o endereço, o contato e os dados para contrato. Os campos com asterisco são obrigatórios. O consentimento de ofertas só é marcado se o cliente autorizar."
+ },
+ {
+  "id": "gerente-g-recebimentos",
+  "texto": "Recebimentos. Recebimentos mostra tudo o que entrou nos caixas das suas lojas, por forma de pagamento: cartão, débito, dinheiro, PIX e cada financeira com o nome dela. Escolha o período e a loja, e imprima ou salve em PDF para conferir com a maquininha e o banco."
+ },
+ {
+  "id": "gerente-g-aparelhos",
+  "texto": "Estoque e entrada de aparelhos. No estoque de aparelhos você confere cada aparelho com o código, o IMEI e a situação. Cada aparelho guarda o histórico desde a entrada. Quem tem permissão faz a entrada de aparelhos com a nota ou o pedido de compra, bipando os IMEIs."
+ },
+ {
+  "id": "gerente-g-etiquetas",
+  "texto": "Etiquetas. Em Etiquetas você lê o código ou o IMEI, monta o lote e gera o PDF no formato da sua impressora, por exemplo a etiqueta térmica de 50 por 30 milímetros. As impressões anteriores ficam guardadas logo abaixo."
+ },
+ {
+  "id": "gerente-g-movimentacoes",
+  "texto": "Movimentações de estoque. Movimentações mostra toda entrada e saída do estoque: compras, vendas, devoluções, danificados, perdidos, extraviados e ajustes. Toda movimentação fica registrada com quem fez e o motivo."
+ },
+ {
+  "id": "gerente-g-inventario",
+  "texto": "Inventário. No inventário você compara o estoque registrado com o que existe de verdade na loja. Toque em Abrir inventário, escolha a loja, bipe os IMEIs e conte os acessórios. Ao concluir, o sistema mostra as divergências para o administrador aprovar os ajustes."
+ },
+ {
+  "id": "gerente-g-transferencias",
+  "texto": "Transferências entre lojas. Para levar produto de uma loja para outra, a loja de origem cria a transferência com os itens. Enquanto não chega, o item fica em trânsito. A loja de destino confirma o recebimento bipando os itens. Assim o estoque das duas lojas fica sempre certo."
+ },
+ {
+  "id": "gerente-g-transferencia-nova",
+  "texto": "Janela: solicitar transferência. Nesta janela você escolhe a loja de origem, a loja de destino e os itens que vão. Confira bem antes de enviar, porque os itens ficam bloqueados para venda enquanto estão em trânsito."
+ },
+ {
+  "id": "gerente-g-relatorios",
+  "texto": "Relatórios de estoque. Em Relatórios de estoque você escolhe o relatório, a loja e toca em Gerar: estoque atual, idade do estoque, não vendidos, estoque baixo, esgotado, divergências e sugestão de reposição. Toda tabela pode ser baixada em planilha."
+ },
+ {
+  "id": "gerente-g-usuarios",
+  "texto": "Gerentes e vendedores. Aqui você vê a equipe das suas lojas, com o perfil, as lojas e a situação de cada pessoa. O cadastro de gente nova e a troca de perfil são feitos só pelo administrador da empresa: se precisar de um vendedor novo, peça a ele. Em Cadastros em andamento você acompanha quem já foi cadastrado e ainda não entrou no sistema."
+ },
+ {
+  "id": "gerente-g-garantias",
+  "texto": "Garantias e assistência. Em Garantias você consulta a garantia e abre a assistência quando o aparelho volta com defeito. A assistência registra o defeito, gera o termo para o cliente assinar e controla o prazo legal de 30 dias. Acompanhe a lista Vencendo em 30 dias para não perder prazo."
+ },
+ {
+  "id": "gerente-g-documentos",
+  "texto": "Documentos. Em Documentos ficam as notas fiscais, comprovantes, documentos de fornecedores, pedidos, termos e transferências. Cada download fica registrado na auditoria."
+ },
+ {
+  "id": "gerente-g-ranking",
+  "texto": "Ranking. O ranking mostra a classificação do dia, da semana e do mês, por quantidade de aparelhos, faturamento ou acessórios, entre vendedores, gerentes ou lojas. Só contam vendas válidas e pagas. O ranking é visto só pelo administrador e pelos gerentes."
+ },
+ {
+  "id": "gerente-g-metas",
+  "texto": "Meta do gerente. No aplicativo Minhas Metas, a meta do gerente é a soma das metas dos vendedores da loja dele, e o realizado é o total vendido pela loja. Quem define as metas, os bônus e as campanhas é só o administrador da empresa. O gerente acompanha a loja e ajuda cada vendedor a chegar lá."
+ },
+ {
+  "id": "gerente-g-intelligence",
+  "texto": "DATACON Intelligence. O DATACON Intelligence responde perguntas sobre a sua loja como se fosse uma pessoa. Toque em uma das perguntas prontas, como qual vendedor vendeu mais no mês, ou escreva a sua e toque em Perguntar. A IA só consulta: ela não cancela, não exclui e não mexe no financeiro."
+ },
+ {
+  "id": "gerente-g-indicadores",
+  "texto": "Indicadores da empresa. Em Indicadores você vê o lucro por loja, a inadimplência, os cancelamentos, o estoque mínimo por modelo e os XML das notas fiscais. Os números são só da sua empresa."
+ },
+ {
+  "id": "gerente-g-gestor",
+  "texto": "Caixa da loja pelo Gestor. Se a loja precisa vender e ninguém abriu o caixa, você pode abrir pelo DATACON Gestor no celular. O caixa fica aberto no seu nome até o fechamento. No fechamento, o Gestor calcula o esperado de cada forma de pagamento para você conferir."
+ },
+ {
+  "id": "gerente-g-fim",
+  "texto": "Fim do módulo do gerente. Você concluiu as telas do gerente. O seu curso também tem o módulo do caixa e o do vendedor, porque o gerente precisa saber fazer tudo o que a equipe faz. Vamos para a prova."
+ },
+ {
+  "id": "admin-a-inicio",
+  "texto": "Tela inicial do administrador. Olá! Este é o treinamento do portal do administrador da empresa. Você tem acesso a tudo da empresa: todas as lojas, a equipe, as configurações e os números. Por isso o seu curso tem também os módulos do gerente, do vendedor e do caixa. Na tela inicial ficam os atalhos e as campanhas da loja."
+ },
+ {
+  "id": "admin-a-entrada",
+  "texto": "Como o administrador entra. O administrador entra no DATACON com o CNPJ da empresa e a senha. Os gerentes, vendedores e caixas entram com o CPF ou a matrícula. Se a empresa contratou pelo site, a primeira senha é provisória, com oito caracteres, e vai só para o e-mail informado na contratação. No primeiro acesso você informa o seu nome, o endereço, quantas lojas e quantos funcionários a empresa tem, e cria a sua senha nova. As lojas são criadas nesse momento, e depois você cadastra a equipe."
+ },
+ {
+  "id": "admin-a-menu",
+  "texto": "Menu do administrador. No menu do administrador aparecem, além do que o gerente tem: DATACON CAIXA, Campanhas, Minhas Metas, Prevenção de fraudes, Administração empresarial, Auditoria, Exportar dados e Configurações."
+ },
+ {
+  "id": "admin-a-lojas",
+  "texto": "Lojas. Em Lojas você cadastra e altera as lojas e filiais. Cada loja tem os próprios registros. Para a nota fiscal, quando a empresa tem mais de uma loja ativa, cada loja precisa ter o próprio CNPJ, que você informa em Alterar. Desativar tira a loja de uso sem apagar o histórico."
+ },
+ {
+  "id": "admin-a-loja-nova",
+  "texto": "Janela: nova loja. Na janela da loja você preenche o nome, o código, o CNPJ, o endereço, o telefone e o responsável. Confira o CNPJ com atenção, porque ele vai nas notas fiscais."
+ },
+ {
+  "id": "admin-a-loja-cnpj",
+  "texto": "CNPJ da loja para a nota fiscal. O CNPJ da nota fiscal segue uma regra simples. Se a empresa tem uma loja ativa só e ela está sem CNPJ, a nota sai com o CNPJ da empresa. Se tem duas lojas ativas ou mais, cada loja precisa do próprio CNPJ: toque em Alterar na linha da loja e informe. Sem isso o caixa daquela loja não emite a NFC-e."
+ },
+ {
+  "id": "admin-a-usuarios",
+  "texto": "Equipe e treinamento. Em Gerentes e vendedores você cadastra e gerencia toda a equipe. Ao lado de cada pessoa aparece a situação do treinamento: concluído ou pendente. Ninguém vende sem concluir o próprio treinamento. Os cadastros em andamento mostram quem ainda não ativou o acesso."
+ },
+ {
+  "id": "admin-a-usuario-perfil",
+  "texto": "Janela: perfil e lojas. Em Perfil e lojas você muda o perfil da pessoa, por exemplo de vendedor para gerente, e as lojas em que ela trabalha. Toda mudança pede motivo e fica na auditoria. Ao mudar de perfil, a pessoa faz só os módulos novos do treinamento."
+ },
+ {
+  "id": "admin-a-caixa",
+  "texto": "DATACON CAIXA no portal. No DATACON CAIXA do portal você abre um caixa e vê os fechamentos por operador, por loja e por período. Cada fechamento mostra o esperado, o contado e a quebra, com a observação do operador. Quebras de caixa chegam para você como aviso."
+ },
+ {
+  "id": "admin-a-campanhas",
+  "texto": "Campanhas. Em Campanhas você cria desafios de vendas. Toque em Nova campanha, dê um nome, o período, as lojas, o critério e o prêmio. O prêmio pode ser por meta alcançada ou a cada quantidade vendida, por exemplo a cada três celulares, cem reais, com limite por vendedor se quiser. Dá para colocar uma imagem, que aparece na tela inicial das lojas."
+ },
+ {
+  "id": "admin-a-campanha-nova",
+  "texto": "Janela: nova campanha. Esta é a janela da campanha. Confira o período e as regras antes de salvar, porque a classificação é apurada ao vivo e o vendedor acompanha quanto falta para o próximo prêmio."
+ },
+ {
+  "id": "admin-a-ranking",
+  "texto": "Ranking e premiação. No ranking, o administrador também configura a premiação do mês: o critério, quem disputa e o prêmio do primeiro, do segundo e do terceiro lugar. No dia primeiro o DATACON fecha o ranking do mês anterior e manda os parabéns. Depois de pagar, toque em Marcar como pago."
+ },
+ {
+  "id": "admin-a-metas",
+  "texto": "Minhas Metas: equipe e aprovação. Em Minhas Metas, na aba Equipe e aprovação, aparecem os gerentes e vendedores já cadastrados no DATACON. Os números mostram quantos ainda não foram enviados, quantos aguardam o Admin Master, quantos já foram liberados e quantos foram recusados. Não precisa cadastrar ninguém de novo."
+ },
+ {
+  "id": "admin-a-metas-envio",
+  "texto": "Enviar a equipe para o Admin Master. Marque as pessoas e toque em Enviar para o Admin Master aprovar, ou use Enviar na linha de cada uma. A pessoa precisa ter um e-mail de verdade no cadastro, porque é para lá que vai o link de criar a senha. Quando o Admin Master recusa, o motivo aparece na linha: corrija em Gerentes e vendedores e toque em Corrigir e reenviar. Liberada a pessoa, ela entra com a matrícula ou o CPF."
+ },
+ {
+  "id": "admin-a-metas-config",
+  "texto": "Metas, campanhas e bônus. Na aba Metas, campanhas e bônus, o botão Definir metas no Minhas Metas abre o aplicativo. Só você, administrador, define as metas de cada loja, em reais ou em unidades, por categoria: aparelhos, seguros, capas, películas e acessórios. O bônus tem faixas de oitenta, cem e cento e vinte por cento da meta. A meta do gerente é a soma das metas dos vendedores da loja. Na campanha você escolhe o período, o produto e o prêmio, que pode ser por alvo alcançado ou a cada quantidade, por exemplo cem reais a cada três celulares, com limite por vendedor se quiser. O total a pagar entra no fechamento do mês. Contam só as vendas do DATACON com a baixa do caixa."
+ },
+ {
+  "id": "admin-a-intelligence",
+  "texto": "DATACON Intelligence. O DATACON Intelligence mostra os alertas do dia e responde perguntas sobre a empresa toda, como o lucro estimado do mês, os aparelhos parados e a previsão de vendas. As respostas usam só o que o seu perfil pode ver."
+ },
+ {
+  "id": "admin-a-indicadores",
+  "texto": "Indicadores da empresa. Os indicadores trazem o lucro por loja, a inadimplência, os cancelamentos, o estoque mínimo por modelo, que você define para cada modelo, e os XML das notas fiscais para mandar ao contador."
+ },
+ {
+  "id": "admin-a-fraudes",
+  "texto": "Prevenção de fraudes. Prevenção de fraudes junta alertas para você analisar: IMEI duplicado, venda dupla, pagamento divergente, alteração incomum, cancelamento frequente, acesso suspeito e movimentação atípica. Nada é bloqueado sozinho: você analisa e registra a conclusão."
+ },
+ {
+  "id": "admin-a-administracao",
+  "texto": "Administração empresarial. A Administração empresarial mostra o faturamento, os custos, o lucro, as despesas e o crescimento, consolidado ou por loja, no período que você escolher."
+ },
+ {
+  "id": "admin-a-auditoria",
+  "texto": "Auditoria. A auditoria registra quem fez, quando, o quê e o motivo, de toda a empresa. Os registros não podem ser alterados nem apagados. Verificar integridade confere se nenhum registro foi mexido. Quando alguém disser que não fez algo, é aqui que você confere."
+ },
+ {
+  "id": "admin-a-exportar",
+  "texto": "Exportar dados. Em Exportar dados você baixa planilhas de vendas, clientes, estoque e mais, que abrem no Excel e no Google Planilhas. Cada exportação fica registrada na auditoria, porque leva dados de clientes."
+ },
+ {
+  "id": "admin-a-config",
+  "texto": "Configurações da empresa. Em Configurações ficam os dados da empresa e o ramo, as regras de venda e de cadastro, as integrações, como a maquininha, o financeiro e o fiscal, e as permissões de cada perfil. Em Permissões você define o que cada perfil pode fazer e o limite de desconto. Mexa com cuidado e sempre salve no fim."
+ },
+ {
+  "id": "admin-a-fiscal",
+  "texto": "Fiscal: atenção à produção. Na parte de financeiro e fiscal fica a emissão da NFC-e. O ambiente da sua empresa está em produção: toda nota emitida vale de verdade na SEFAZ. Nunca use o caixa para emitir nota de teste."
+ },
+ {
+  "id": "admin-a-fim",
+  "texto": "Fim do módulo do administrador. Você concluiu as telas do administrador. Depois desta prova, o seu curso segue com os módulos do gerente, do vendedor e do caixa. Quando concluir todos, a venda é liberada para você."
+ },
+ {
+  "id": "solution-s-inicio",
+  "texto": "Central do SOLUTION. Olá! Este é o treinamento do SOLUTION, a central de suporte do DATACON. Aqui os atendentes recebem as conversas das empresas: administradores, gerentes, vendedores e caixas. No menu da esquerda ficam a caixa de entrada, os seus atendimentos, os concluídos, a equipe técnica, a base de conhecimento e as ferramentas das empresas."
+ },
+ {
+  "id": "solution-s-entrada",
+  "texto": "Caixa de entrada. A caixa de entrada mostra quem está esperando um atendente, do mais antigo para o mais novo. Atenda sempre na ordem. Quando você assume um chamado, a sua saudação com o seu nome vai sozinha para a pessoa, e o tempo da primeira resposta conta desde que ela pediu um atendente."
+ },
+ {
+  "id": "solution-s-meus",
+  "texto": "Meus atendimentos. Em Meus atendimentos ficam as conversas que estão com você. Responda pela caixa de texto, mande prints e use as respostas prontas. A Nota interna é só para a equipe: a pessoa não vê. Conclua o atendimento quando o problema estiver resolvido, escolhendo a causa."
+ },
+ {
+  "id": "solution-s-conversa",
+  "texto": "Dentro do atendimento. Dentro do atendimento você vê a conversa, o protocolo, a prioridade e o botão Concluir. Abaixo da conversa ficam as ferramentas: Responder, Nota interna, Respostas prontas, Artigos, Formulário, Tutorial guiado, Sugerir resposta e Resumir. Sugerir resposta pede um rascunho para a IA, e Revisar com IA corrige o português, deixa mais curta ou mais acolhedora. Leia sempre antes de enviar."
+ },
+ {
+  "id": "solution-s-respostas",
+  "texto": "Janela: respostas prontas. Em Respostas prontas ficam as mensagens da equipe, separadas por categoria, como atendimento e acesso e senha. As variáveis entre chaves, como nome, protocolo e empresa, são preenchidas sozinhas. Carregar modelos traz as respostas prontas de fábrica, por categoria. Use, edite ou crie uma nova. As respostas de mensalidade só aparecem quando quem chamou é o administrador ou o gerente."
+ },
+ {
+  "id": "solution-s-ficha",
+  "texto": "Ficha da pessoa. Do lado direito fica a ficha da pessoa: nome, matrícula, perfil, telefone, e-mail, situação, último acesso e a loja do chamado. Toda consulta a esses dados fica registrada na auditoria, por causa da LGPD: use só para o atendimento. Aqui ficam também o Pedir QR Code novo do autenticador, o Resetar o sistema e o Robô de diagnóstico, que confere a conta, o acesso, a empresa, as lojas, o caixa e os erros, e mostra o que dá para corrigir."
+ },
+ {
+  "id": "solution-s-trocar-email",
+  "texto": "Trocar o e-mail da pessoa. Quando a pessoa perdeu o acesso ao e-mail antigo, use Trocar e-mail. O sistema manda no chat deste atendimento um link para ela cadastrar o e-mail novo. O link vale vinte e quatro horas e funciona uma vez só. Você nunca digita o e-mail novo por ela, e o acesso dela precisa estar ativo."
+ },
+ {
+  "id": "solution-s-ordem",
+  "texto": "Aba Ordem. Na aba Ordem você consulta a ordem de venda pelo número, ou ela é ligada sozinha quando a pessoa escreve o número no chat. Você vê a situação e os pagamentos. Cancelar ordem só aparece para ordem ainda não paga, e só quando o atendimento foi aberto pelo gerente ou pelo administrador da loja. Se for vendedor ou caixa, oriente a pedir ao gerente. Venda paga é cancelada pela própria loja, na devolução do caixa."
+ },
+ {
+  "id": "solution-s-todos",
+  "texto": "Todos em atendimento. Todos em atendimento mostra as conversas abertas da equipe inteira. Serve para ajudar um colega ou assumir quando alguém sai do turno, pelo Passar o turno."
+ },
+ {
+  "id": "solution-s-assistente",
+  "texto": "Com o assistente. Com o assistente mostra as conversas que a IA está respondendo sozinha pela base de ajuda. Se perceber que a pessoa não está sendo ajudada, assuma a conversa."
+ },
+ {
+  "id": "solution-s-concluidos",
+  "texto": "Concluídos e retornos. Em Concluídos ficam os atendimentos encerrados, com a avaliação da pessoa. Em Retornos agendados ficam os casos em que você prometeu voltar a falar com a pessoa em um dia e hora. Cumpra sempre o retorno."
+ },
+ {
+  "id": "solution-s-protocolo",
+  "texto": "Procurar protocolo. Procurar protocolo acha qualquer atendimento pelo número que a pessoa informa. Todo atendimento tem um protocolo, que vai para a pessoa no começo da conversa."
+ },
+ {
+  "id": "solution-s-tecnica",
+  "texto": "Equipe técnica. Quando você não souber resolver, abra um chamado para a equipe técnica de dentro do atendimento. Escolha o tipo, a prioridade, explique o problema e mande o print. A equipe técnica tem 72 horas para responder, e a resposta volta para você passar à pessoa. Nunca prometa um prazo menor."
+ },
+ {
+  "id": "solution-s-base",
+  "texto": "Base de conhecimento. A base de conhecimento tem os passo a passo com imagens que o assistente usa para responder. Consulte antes de responder e mande o artigo para a pessoa quando ajudar. A IA cria artigos novos a partir dos atendimentos, e a equipe revisa."
+ },
+ {
+  "id": "solution-s-mensalidades",
+  "texto": "Mensalidades. Em Mensalidades você vê se a empresa está em dia ou em atraso, para explicar um bloqueio de vendas por falta de pagamento. O SOLUTION informa e orienta, mas não dá desconto nem perdoa mensalidade."
+ },
+ {
+  "id": "solution-s-status",
+  "texto": "Status do sistema. Status do sistema mostra se algum serviço está com problema. Se o problema for do sistema e atingir várias empresas, confira aqui antes de abrir chamados repetidos."
+ },
+ {
+  "id": "solution-s-empresas",
+  "texto": "Empresas e bloqueios. Em Empresas e bloqueios você vê a situação de acesso da empresa e o código de bloqueio que aparece na tela da pessoa. Só o administrador da empresa pode pedir o desbloqueio."
+ },
+ {
+  "id": "solution-s-saude",
+  "texto": "Saúde das empresas. Saúde das empresas mostra as empresas com mais dificuldade, para o SOLUTION procurar antes que elas reclamem."
+ },
+ {
+  "id": "solution-s-equipe",
+  "texto": "Equipe SOLUTION. Em Equipe SOLUTION ficam os colegas, quem está disponível, a escala de plantão e o chat da equipe. Marque-se como disponível quando começar o turno."
+ },
+ {
+  "id": "solution-s-regras",
+  "texto": "Regras de ouro do atendimento. Regras de ouro. Primeiro: nunca peça a senha nem o código do autenticador. Segundo: o SOLUTION não vê dados comerciais das empresas, como vendas, clientes e valores. Terceiro: toda ação técnica pede motivo e fica na auditoria. Quarto: confirme quem é a pessoa antes de reenviar acesso. E quinto: seja gentil e claro, em linguagem simples."
+ },
+ {
+  "id": "solution-s-conta",
+  "texto": "Minha conta. Em Minha conta você troca a sua senha e mantém o Google Autenticador ativo. A sua conta tem acesso a dados de muitas empresas, então guarde a senha com cuidado."
+ },
+ {
+  "id": "tecnico-t-lista",
+  "texto": "Chamados técnicos. Olá! Este é o treinamento do suporte técnico. Os chamados técnicos são as dúvidas que o SOLUTION não conseguiu resolver e encaminhou para a equipe técnica. O prazo de resposta é de 72 horas, e cada chamado mostra quanto falta. Em aberto, sem leitura e concluídos ficam separados."
+ },
+ {
+  "id": "tecnico-t-chamado",
+  "texto": "Dentro do chamado técnico. Ao abrir o chamado você vê o número, o protocolo do atendimento, a empresa, a prioridade e a conversa com o atendente. Responda pela caixa de texto e mande imagens quando ajudar. O atendente recebe a resposta e passa para a pessoa."
+ },
+ {
+  "id": "tecnico-t-menu",
+  "texto": "Menu de ferramentas técnicas. O botão de ferramentas técnicas abre este menu, em três grupos: diagnóstico, pessoa e empresa, e resposta e conhecimento. Uma ferramenta apagada precisa de um atendimento ligado ao chamado. Toda ação pede motivo e fica registrada na auditoria."
+ },
+ {
+  "id": "tecnico-t-reset",
+  "texto": "Resetar o sistema da pessoa. Resetar o sistema da pessoa desconecta, limpa e destrava o portal de quem está com a tela travada. Vale para gerente, vendedor e caixa. Erros do sistema ao vivo mostram os erros da última hora, da pessoa, da empresa ou de todos. Ordem da venda consulta a ordem, o histórico e permite cancelar a pedido da empresa."
+ },
+ {
+  "id": "tecnico-t-acesso",
+  "texto": "Acesso da pessoa. Acesso da pessoa mostra o que o perfil vê e faz no sistema, com as permissões da empresa, as lojas, a conta, o autenticador e as travas. Ele não mostra clientes, vendas nem valores: é o jeito seguro de entender o problema sem entrar na conta da pessoa."
+ },
+ {
+  "id": "tecnico-t-destravar",
+  "texto": "Destravar login e sessões. Destravar login libera a pessoa que errou a senha, o código do autenticador ou a senha do caixa muitas vezes. Sessões mostra o último acesso e permite derrubar todas as sessões, por exemplo quando a pessoa perdeu o celular. Depois disso ela precisa entrar de novo."
+ },
+ {
+  "id": "tecnico-t-reenvio",
+  "texto": "Reenviar link de cadastro. Reenviar link de cadastro manda de novo o acesso para vendedor, gerente, cadastro pendente ou atendente do SOLUTION. O link vai só para o e-mail que está no cadastro, nunca para outro, e fica na auditoria. Senha nova e QR Code do autenticador mandam links que valem por pouco tempo."
+ },
+ {
+  "id": "tecnico-t-caixa",
+  "texto": "Fechar caixa aberto. Fechar caixa aberto é para o caixa que não fecha por problema no fechamento. O técnico fecha com o valor esperado, e a empresa confere o dinheiro depois. Use só quando o fechamento normal falhar."
+ },
+ {
+  "id": "tecnico-t-venda",
+  "texto": "Destravar ordem ou IMEI. Destravar ordem ou IMEI resolve a ordem parada em aguardando ou o aparelho preso em reserva. O sistema explica o que está travado e só libera quando é seguro. Ele não apaga venda paga."
+ },
+ {
+  "id": "tecnico-t-fiscal",
+  "texto": "Conferir a nota fiscal. Conferir a nota fiscal mostra a configuração da NFC-e da empresa e as notas recusadas pela SEFAZ, com o motivo explicado. É só leitura: a ferramenta não reemite nota. A explicação pode ir direto para a resposta."
+ },
+ {
+  "id": "tecnico-t-linha",
+  "texto": "Linha do tempo da pessoa. A linha do tempo da pessoa mostra o que ela fez e o que fizeram no cadastro dela, pela auditoria da empresa: login, troca de senha, bloqueio, mudança de perfil. Ajuda a entender o que aconteceu antes do problema."
+ },
+ {
+  "id": "tecnico-t-copiloto",
+  "texto": "Copiloto de mensagens. O copiloto de mensagens escreve a resposta com a IA. Você revisa, corrige e envia, com até quatro imagens mostrando onde tocar. Os modelos de resposta são as respostas prontas da equipe técnica, que você pode personalizar."
+ },
+ {
+  "id": "tecnico-t-modelos",
+  "texto": "Janela: modelos de resposta. Em Modelos de resposta ficam as respostas prontas da equipe técnica, separadas por categoria: atendimento, acesso e senha, autenticador, matrícula e cadastro, caixa, nota fiscal, vendas e ordens, estoque e IMEI, Minhas Metas, campanhas, lojas e empresa, impressão e sistema. Toque numa categoria ou procure pelo texto. Os modelos já vêm com o nome da pessoa, o protocolo e a empresa do chamado. Use como está, ou toque em Personalizar para salvar a sua versão."
+ },
+ {
+  "id": "tecnico-t-conhecimento",
+  "texto": "Artigo, comunicado e retorno. Criar artigo com a solução transforma a resposta em passo a passo na base de conhecimento. Avisar todas as empresas publica um comunicado nos portais quando o problema é do sistema. Retorno por e-mail manda a resposta para o atendente, e Copiar resumo copia o caso inteiro."
+ },
+ {
+  "id": "tecnico-t-concluir",
+  "texto": "Concluir o chamado técnico. Para concluir, escolha a causa e descreva a solução. Se o mesmo problema se repete, marque de qual chamado ele repete. Depois de concluir, o sistema oferece criar o artigo com a solução."
+ },
+ {
+  "id": "tecnico-t-saude",
+  "texto": "Saúde técnica do sistema. Saúde técnica do sistema mostra, em linguagem simples, os erros do servidor, os e-mails enviados, as entradas no sistema e os backups. Nenhum dado de empresa aparece aqui. Comece o dia por esta tela."
+ },
+ {
+  "id": "master-m-inicio",
+  "texto": "Solicitações de empresas. Olá! Este é o treinamento completo do Admin Master, o painel da plataforma DATACON. A primeira tela é Solicitações de empresas: as empresas que pediram para usar o DATACON. Confira a identificação e aprove, que o sistema cria a empresa e manda as boas-vindas, ou reprove com o motivo. Copiar e Enviar link de cadastro mandam o endereço de cadastro para um interessado."
+ },
+ {
+  "id": "master-m-contratacao",
+  "texto": "Contratação pelo site. Quem contrata pelo site de vendas informa só o CNPJ, o nome da empresa, o telefone e o e-mail. O pedido aparece em Solicitações de empresas. Com a aprovação automática ligada, a empresa já é criada, e a senha provisória, com oito caracteres, vai só para o e-mail informado: ela nunca aparece para você. Se o e-mail falhar, use Reenviar acesso na empresa aprovada, que gera uma senha provisória nova. No primeiro acesso o administrador entra com o CNPJ e cria a senha dele."
+ },
+ {
+  "id": "master-m-menu",
+  "texto": "Menu do Admin Master. O menu é dividido em empresas e acessos, SOLUTION, financeiro e comunicação, e sistema. No topo ficam os botões de Manutenção, que bloqueia os portais das empresas e o caixa durante uma manutenção, e de Chamados técnicos, com a quantidade em aberto."
+ },
+ {
+  "id": "master-m-empresas",
+  "texto": "Empresas e assinaturas. Empresas e assinaturas lista todas as empresas, o plano e a situação da assinatura. Na Ficha você vê os logins, a matrícula de cada pessoa e reenvia o acesso. Em Assinatura você muda o plano e em Bloquear você suspende a empresa, com motivo. O Admin Master não vê vendas nem clientes das empresas."
+ },
+ {
+  "id": "master-m-aprovacoes",
+  "texto": "Liberação de usuários. Em Liberação de usuários chegam os gerentes, vendedores e caixas cadastrados pelas empresas, quando a liberação da plataforma está ligada. Você vê só o nome, o perfil e a empresa, e libera ou recusa com motivo."
+ },
+ {
+  "id": "master-m-planos",
+  "texto": "Planos e site de vendas. Em Planos você cria e edita os planos com preço e recursos. Os planos ativos marcados no site aparecem no site de vendas do DATACON, com o botão de contratar. Depois de mudar, toque em Atualizar o site."
+ },
+ {
+  "id": "master-m-links",
+  "texto": "Links e mensagens. Links e mensagens tem o endereço de cada portal com a explicação pronta: site de vendas, cadastro de empresas, portais das empresas e da equipe DATACON. Copie ou envie com explicação pelo WhatsApp ou e-mail."
+ },
+ {
+  "id": "master-m-metas",
+  "texto": "Logins do Minhas Metas. Só entra no Minhas Metas quem você libera aqui. O administrador da empresa envia a equipe, e você aprova e envia, ou recusa com motivo. Na liberação vai por e-mail um link, que vale sete dias e funciona uma vez, para a pessoa criar a senha. O login é a matrícula do DATACON."
+ },
+ {
+  "id": "master-m-bloqueios",
+  "texto": "Bloqueio de acesso. Em Bloqueio de acesso você bloqueia ou libera a empresa, as vendas, uma loja ou uma pessoa, sempre com motivo e código. Quem é bloqueado vê o código na tela. Os pedidos de desbloqueio dos administradores chegam na aba Pedidos de desbloqueio."
+ },
+ {
+  "id": "master-m-contas-teste",
+  "texto": "Apagar contas de teste. Apagar contas de teste mostra todos os logins, empresa por empresa, para tirar os de teste. A sua conta e a equipe SOLUTION nunca aparecem para marcar. Sai só o login e o cadastro da pessoa: lojas, vendas, clientes e estoque ficam. Antes de apagar o sistema guarda uma cópia, e você confirma digitando APAGAR e a quantidade."
+ },
+ {
+  "id": "master-m-equipe",
+  "texto": "Equipe SOLUTION. Em Equipe SOLUTION você cadastra os atendentes. O sistema gera a matrícula e a senha provisória e manda o acesso por e-mail e WhatsApp. No primeiro acesso o atendente troca a senha e ativa o Google Authenticator. Aqui você também desativa, reenvia o acesso e passa o turno."
+ },
+ {
+  "id": "master-m-suporte",
+  "texto": "Chamados do SOLUTION. Em Chamados você acompanha a fila do SOLUTION como os atendentes veem: fila, meus, em atendimento, assistente e concluídos. Você pode atender e procurar um chamado pelo número."
+ },
+ {
+  "id": "master-m-tecnicos",
+  "texto": "Chamados técnicos. Chamados técnicos são as dúvidas que a equipe SOLUTION encaminhou para você, com prazo de 72 horas. O módulo de suporte técnico deste curso explica cada ferramenta técnica em detalhe."
+ },
+ {
+  "id": "master-m-desempenho",
+  "texto": "Desempenho do suporte. Desempenho do suporte mostra os chamados do período, quantos o assistente resolveu sozinho, o tempo médio da primeira resposta, os que passaram do prazo e a avaliação média."
+ },
+ {
+  "id": "master-m-base",
+  "texto": "Base de conhecimento. Na base de conhecimento ficam os passo a passo com imagens. A IA aprende sozinha com os atendimentos concluídos, todo dia de madrugada, e marca o que criou para a equipe revisar. Ver como a pessoa vê mostra o artigo do jeito que o cliente enxerga."
+ },
+ {
+  "id": "master-m-config-suporte",
+  "texto": "Configurações do SOLUTION. Configurações do SOLUTION define o horário de atendimento, as mensagens automáticas, os prazos e como o assistente se comporta antes de passar para um atendente."
+ },
+ {
+  "id": "master-m-cancelamento",
+  "texto": "Cancelamento administrativo. O cancelamento administrativo cancela uma ordem aberta que a empresa não consegue cancelar sozinha, sempre a pedido dela, em quatro passos: empresa, ordem, motivo e confirmação. Só ordem aberta, sem pagamento e sem nota fiscal. Fica tudo na auditoria."
+ },
+ {
+  "id": "master-m-mensalidades",
+  "texto": "Mensalidades. Mensalidades são geradas todo mês pelo valor da assinatura, com boleto e PIX pelo Asaas e baixa automática. A régua de cobrança avisa, bloqueia as vendas e suspende sozinha, e o pagamento libera na hora."
+ },
+ {
+  "id": "master-m-avisos",
+  "texto": "Avisos gerais. Avisos gerais são comunicados para todas as empresas: uma faixa no topo dos portais e do caixa, ou uma arte em tela cheia ao entrar. Use para manutenção, novidade ou alerta, com data de início e fim."
+ },
+ {
+  "id": "master-m-status",
+  "texto": "Status e comunicados. Status e comunicados mostra a situação de cada serviço, conferida a cada dois minutos, e os comunicados do SOLUTION para administradores, gerentes, vendedores e caixas."
+ },
+ {
+  "id": "master-m-nps",
+  "texto": "Pesquisa de satisfação. Uma vez por mês os administradores e gerentes respondem de zero a dez quanto recomendariam o DATACON. Aqui você vê o NPS, os promotores e os detratores. Ligue para os detratores para entender o motivo."
+ },
+ {
+  "id": "master-m-auditoria",
+  "texto": "Auditoria da plataforma. A auditoria da plataforma registra cadastros, aprovações, bloqueios, assinaturas, acessos, treinamentos e liberações. Os registros são imutáveis e encadeados. Verificar integridade confere a corrente, e Exportar baixa em planilha."
+ },
+ {
+  "id": "master-m-logs",
+  "texto": "Logs técnicos. Logs técnicos mostra a saúde técnica do sistema: erros do servidor, e-mails, entradas e backups, sem dados de empresa."
+ },
+ {
+  "id": "master-m-ia",
+  "texto": "Provedor de IA. Provedor de IA define qual inteligência artificial o DATACON usa no assistente, no Intelligence e no copiloto. A chave do provedor fica guardada no cofre do servidor, nunca na tela."
+ },
+ {
+  "id": "master-m-config",
+  "texto": "Configurações da plataforma. Configurações da plataforma tem as aprovações automáticas de empresas e de usuários, as matrículas e a integração com o Minhas Metas. Com a aprovação automática desligada, os pedidos esperam você aprovar."
+ },
+ {
+  "id": "master-m-teste",
+  "texto": "Empresa de teste. Empresa de teste é a sua empresa própria para testar e demonstrar os portais. Escolha o ramo e entre como administrador, gerente, vendedor ou caixa. As empresas clientes continuam fora do alcance do Admin Master."
+ },
+ {
+  "id": "master-m-treinamentos",
+  "texto": "Treinamentos. Em Treinamentos, no bloco Enviar o treinamento para a equipe, você escolhe a equipe SOLUTION ou uma empresa, marca as pessoas, como gerentes e vendedores, e clica em Gerar links e enviar por e-mail. Cada pessoa recebe um link com código e senha no e-mail cadastrado, e o que ela concluir pelo link também libera as vendas dela. Quem não tem e-mail recebe pela mensagem que você copia. A senha aparece uma vez só. Para alguém sem cadastro, use o Link avulso. Aqui também fica a liberação de emergência: você pode liberar a venda de uma empresa por alguns dias sem o treinamento, ou desligar a obrigatoriedade para todos. As duas pedem motivo e ficam na auditoria."
+ },
+ {
+  "id": "master-m-seguranca",
+  "texto": "Minha conta. Em Minha conta você troca a sua senha e mantém o autenticador. A conta do Admin Master controla a plataforma inteira: nunca compartilhe o acesso."
+ },
+ {
+  "id": "frase-prova",
+  "texto": "Hora da prova. Leia cada pergunta e escolha a resposta certa."
+ },
+ {
+  "id": "frase-aprovado",
+  "texto": "Parabéns! Você foi aprovado. Você concluiu o treinamento. A venda está liberada para você."
+ },
+ {
+  "id": "frase-modulo",
+  "texto": "Parabéns! Você foi aprovado. Módulo concluído."
+ }
+]
